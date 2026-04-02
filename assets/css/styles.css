@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #111;
+    color: white;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+#stats {
+    font-size: 18px;
+    margin: 10px;
+}
+
+canvas {
+    background: black;
+    border: 2px solid white;
+    margin-top: 10px;
+}
