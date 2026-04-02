@@ -1,21 +1,47 @@
 body {
-    font-family: Arial, sans-serif;
-    text-align: center;
-    background: #111;
+    background: radial-gradient(circle, #111, #000);
     color: white;
+    text-align: center;
+    font-family: 'Segoe UI';
 }
 
-h2 {
-    margin-top: 20px;
+.screen {
+    display: none;
+    margin-top: 40px;
 }
 
-#stats {
-    font-size: 18px;
-    margin: 10px;
+.active {
+    display: block;
 }
 
 canvas {
     background: black;
-    border: 2px solid white;
+    border: 2px solid cyan;
+    border-radius: 15px;
+    box-shadow: 0 0 20px cyan;
     margin-top: 10px;
+}
+
+.btn-cyan {
+    background: cyan;
+    color: black;
+    font-weight: bold;
+}
+
+.progress {
+    width: 300px;
+    margin: auto;
+    height: 20px;
+}
+
+.progress-bar {
+    background: lime;
+    width: 100%;
+}
+
+.footer {
+    margin-top: 40px;
+    padding: 10px;
+    background: #111;
+    border-top: 2px solid cyan;
 }

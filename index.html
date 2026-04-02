@@ -2,24 +2,51 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Canvas Niveles</title>
+    <title>Bubble Game</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="./assets/css/styles.css">
     <link rel="shortcut icon" href="./assets/img/icon.png" type="image/x-icon">
 </head>
 <body>
 
-<h2>Juego de Elementos</h2>
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+        <span class="navbar-brand">🎮 Bubble Game</span>
+        <span class="text-white">Eduardo Nava</span>
+    </div>
+</nav>
 
-<p id="stats">
-    Eliminados: 0 (0%)
-</p>
+<!-- PANTALLA INICIO -->
+<div id="startScreen" class="screen active">
+    <h1>Bubble Game</h1>
+    <button class="btn btn-cyan" onclick="startGame()">Iniciar Juego</button>
+</div>
 
-<canvas id="canvas3"></canvas>
+<!-- PANTALLA JUEGO -->
+<div id="gameScreen" class="screen">
+    <p id="stats"></p>
+
+    <div class="progress mb-2">
+        <div id="timeBar" class="progress-bar"></div>
+    </div>
+
+    <canvas id="canvas3"></canvas>
+</div>
+
+<!-- PANTALLA FINAL -->
+<div id="endScreen" class="screen">
+    <h2 id="finalText"></h2>
+    <p id="finalScore"></p>
+    <button class="btn btn-cyan" onclick="location.reload()">Reiniciar</button>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>Desarrollado por Eduardo Nava | Canvas API 🎨</p>
+</footer>
 
 <script src="./assets/js/main.js"></script>
-<script>
-    initRebote(10);
-</script>
-
 </body>
 </html>
